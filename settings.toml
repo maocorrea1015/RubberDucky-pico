@@ -1,0 +1,3 @@
+CIRCUITPY_USB_DEVICE = "keyboard,mouse"
+CIRCUITPY_USB_MODE = "host"
+enable_usb_device = true
